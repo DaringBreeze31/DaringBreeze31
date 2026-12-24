@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey all, I'm DaringBreeze31 🚀
 
-<!--
-**DaringBreeze31/DaringBreeze31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student. One more refactor.
 
-Here are some ideas to get you started:
+Hey! Exploring Swift • Computer engineering student • TypeScript, React & Node.js 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Rust & Linux, Java & Kotlin, Lua, JavaScript & React, R, Go, TypeScript
+
+**Random fact:** I read changelogs for fun.
+
+**Spoken languages:** Learning Hindi
+
+**Quick intro:** CS student · Java.
+
+Thanks for reading — feel free to look around.
